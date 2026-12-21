@@ -110,7 +110,7 @@ jobs:
           terraform workspace select live
           terraform apply --target module.site -auto-approve
         working-directory: terraform
-      - uses: aws-actions/aws-lambda-deploy@d496277188b89f0be02d7a2216fc912c0427702a #v1.1.2
+      - uses: aws-actions/aws-lambda-deploy@7e433b7373c0aa43cf2ca1bd32b3f670e60c5759 #v1.2.0
         with:
           function-name: diagram-backend
           package-type: Image
